@@ -1,0 +1,13 @@
+services:
+  mosquitto:
+    image: eclipse-mosquitto:2.1.4-alpine
+    ports:
+      - "127.0.0.1:9884:8884"
+    volumes:
+      - type: bind
+        source: ${LOCALAPPDATA}/Projet11-MQTT/runtime
+        target: /mosquitto/config
+        read_only: true
+      - mqtt-data:/mosquitto/data
+volumes:
+  mqtt-data:

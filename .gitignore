@@ -1,0 +1,17 @@
+.env
+.env.*
+secrets/
+runtime/
+*.key
+*.pem
+*.crt
+*.p12
+*.pfx
+password.txt
+mosquitto-test.conf*
+mosquitto.conf
+tls-debug.log
+*.log
+*.db
+*_cred.json
+node-red/.config*
